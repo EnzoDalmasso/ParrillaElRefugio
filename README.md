@@ -1,5 +1,28 @@
 # Parrilla el Refugio
 
+**English** · [Español](#español)
+
+## English
+
+Website for Parrilla el Refugio, a grill restaurant in Cañada de Gómez (Santa Fe, Argentina). It was built as a demo to show the owner how his own website could work, with a digital menu and online bookings.
+
+Customers see the menu from a QR code on the table and can book from their phone, while the restaurant does not have to learn any new tool: the booking arrives as a WhatsApp message.
+
+**Main features**
+- Home page with specialties, Google reviews, menu preview, photo gallery with lightbox and contact with map.
+- Digital menu (`/menu`) with 19 products in 6 categories, search and sticky category bar.
+- Four-step booking form (date, guests, time, details) validated with Zod in the browser and on the server.
+
+**Status:** working demo; bookings are not stored in a database yet.
+
+**Tech stack:** Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, Motion, React Hook Form, Zod, Radix UI.
+
+> The complete documentation (setup, architecture and details) is in Spanish below.
+
+---
+
+## Español
+
 Sitio web para Parrilla el Refugio, una parrilla de Cañada de Gómez, Santa Fe (Av. Santa Fe 1901). Lo armé como demo para mostrarle al dueño cómo podría funcionar una web propia, con menú digital y reservas online, en lugar de depender solo de la ficha de Google Maps y de WhatsApp.
 
 La idea es que el cliente vea la carta desde un QR en la mesa y pueda reservar desde el celular, y que el restaurante no tenga que aprender ninguna herramienta nueva: la reserva le llega como un mensaje de WhatsApp ya armado, al mismo número que figura en Google Maps.
